@@ -1,0 +1,26 @@
+[
+  {
+    "Fecha": "2025-11-10T16:08:06.3901678-03:00",
+    "Tipo": 3,
+    "ProductoId": 1,
+    "ProductoNombre": "Auriculares Sony WH-CH520",
+    "Cantidad": 7,
+    "StockAntes": 12,
+    "StockDespues": 5,
+    "PrecioUnitario": 89999,
+    "Total": 629993,
+    "Notas": "Venta"
+  },
+  {
+    "Fecha": "2025-11-10T16:08:33.8101779-03:00",
+    "Tipo": 3,
+    "ProductoId": 1,
+    "ProductoNombre": "Auriculares Sony WH-CH520",
+    "Cantidad": 5,
+    "StockAntes": 5,
+    "StockDespues": 0,
+    "PrecioUnitario": 89999,
+    "Total": 449995,
+    "Notas": "Venta"
+  }
+]

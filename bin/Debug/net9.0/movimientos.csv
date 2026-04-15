@@ -1,0 +1,3 @@
+﻿Fecha;Tipo;ProductoId;ProductoNombre;Cantidad;StockAntes;StockDespues;PrecioUnitario;Total;Notas
+10/11/2025 16:08;Venta;1;"Auriculares Sony WH-CH520";7;12;5;89999,00;629993,00;"Venta"
+10/11/2025 16:08;Venta;1;"Auriculares Sony WH-CH520";5;5;0;89999,00;449995,00;"Venta"

@@ -1,0 +1,53 @@
+{
+  "NextId": 7,
+  "Items": [
+    {
+      "Id": 1,
+      "Nombre": "Auriculares Sony WH-CH520",
+      "Categoria": 1,
+      "Precio": 89999,
+      "Stock": 0,
+      "StockMinimo": 5
+    },
+    {
+      "Id": 2,
+      "Nombre": "Smart TV 43\u0022 LG 4K",
+      "Categoria": 2,
+      "Precio": 499999,
+      "Stock": 4,
+      "StockMinimo": 2
+    },
+    {
+      "Id": 3,
+      "Nombre": "Mouse Logitech G203",
+      "Categoria": 4,
+      "Precio": 24999,
+      "Stock": 6,
+      "StockMinimo": 6
+    },
+    {
+      "Id": 4,
+      "Nombre": "Notebook Lenovo i5 16GB/512",
+      "Categoria": 3,
+      "Precio": 1299999,
+      "Stock": 3,
+      "StockMinimo": 2
+    },
+    {
+      "Id": 5,
+      "Nombre": "Samsung A35 5G",
+      "Categoria": 4,
+      "Precio": 30000,
+      "Stock": 22,
+      "StockMinimo": 5
+    },
+    {
+      "Id": 6,
+      "Nombre": "Cargador Nootbook  HP",
+      "Categoria": 4,
+      "Precio": 25000,
+      "Stock": 10,
+      "StockMinimo": 2
+    }
+  ]
+}
